@@ -112,6 +112,9 @@ export const GlobalFooter = () => {
             © {new Date().getFullYear()} referrals.live — All sales final where permitted by law.
           </p>
           <div className="flex items-center gap-4">
+            <a href="mailto:support@referrals.live" className="text-[10px] text-white/25 tracking-[0.2em] hover:text-white/50 transition-colors">
+              support@referrals.live
+            </a>
             <Link to="/blog" className="text-[10px] text-white/25 uppercase tracking-[0.2em] hover:text-white/50 transition-colors">
               Blog
             </Link>

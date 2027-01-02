@@ -54,6 +54,13 @@ export function Contact() {
         We read everything sent through the form below — corrections, guide questions, program suggestions, paid placement
         inquiries.
       </p>
+      <p className="mt-3 text-sm text-muted">
+        Prefer email? Reach us directly at{" "}
+        <a href="mailto:support@referrals.live" className="text-gold hover:underline">
+          support@referrals.live
+        </a>
+        .
+      </p>
 
       <div className="mt-8 space-y-4 text-sm text-muted">
         <h2 className="font-display text-2xl font-bold text-white">What to write about</h2>
